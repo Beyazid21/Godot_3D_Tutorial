@@ -1,0 +1,23 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1771445354
+icon.webp::CompressedTexture2D::27118964165343846::1770976411::1770976487::1::::<><>::
+main.gd::GDScript::-1::1771325138::0::1::::<>Node<>::
+main.tscn::PackedScene::4606028008799411819::1771358586::0::1::::<><>::res://main.gd<>uid://bbd4jig5cilqj::::res://player.tscn<>uid://dipilal4qoojy::::res://mob.tscn<>uid://cyxhh7ddkn62q::::res://fonts/Montserrat-Medium.ttf<>res://score_label.gd
+mob.gd::GDScript::-1::1771319918::0::1::::<>CharacterBody3D<>::
+mob.tscn::PackedScene::7752243864501968466::1771358586::0::1::::<><>::res://mob.gd<>uid://bicorb7we351t::::res://art/mob.glb
+music_player.tscn::PackedScene::2437253646383181837::1771358586::0::1::::<><>::uid://c5qpnfga41t4p::::res://art/House In a Forest Loop.ogg
+player.gd::GDScript::-1::1771316950::0::1::::<>CharacterBody3D<>::
+player.tscn::PackedScene::2464579956350375029::1771358586::0::1::::<><>::res://player.gd<>uid://d0ypm0v45pwdv::::res://art/player.glb
+score_label.gd::GDScript::-1::1771229086::0::1::::<>Label<>::
+::res://art/::1770976488
+body.tres::StandardMaterial3D::-1::1770976411::0::1::::<><>::
+eye.tres::StandardMaterial3D::-1::1770976411::0::1::::<><>::
+House In a Forest Loop.ogg::AudioStreamOggVorbis::6912470962729766485::1770976411::1770976487::1::::<><>::
+mob.glb::PackedScene::2952940687663745631::1770976411::1770976488::1::::<><>::
+mob_body.tres::StandardMaterial3D::-1::1770976411::0::1::::<><>::
+mob_eye.tres::StandardMaterial3D::-1::1770976411::0::1::::<><>::
+player.glb::PackedScene::8964461739428881931::1770976411::1770976488::1::::<><>::
+pupil.tres::StandardMaterial3D::-1::1770976411::0::1::::<><>::
+::res://fonts/::1770976487
+LICENSE.txt::TextFile::-1::1770976411::0::1::::<><>::
+Montserrat-Medium.ttf::FontFile::6505293508080888906::1770976411::1770976487::1::::<><>::
